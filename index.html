@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr"><head><meta property="og:title" content="Lumière · Une table à Saint-Germain"><meta property="og:description" content="Entrez dans le bistrot, choisissez votre table et découvrez la carte. Visite interactive d’un restaurant fictif."><meta property="og:image" content="https://nexiope-addplus.github.io/lumiere-paris-demo/images/05-evening.jpg"><link rel="icon" href="data:,">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumière — Bistrot français à Saint-Germain-des-Prés, Paris 6e · Démonstration</title>
+<meta name="description" content="Découvrez Lumière, un bistrot parisien imaginaire à Saint-Germain-des-Prés. Visite immersive à 360°, carte de saison et simulation de réservation.">
+<meta name="theme-color" content="#271913"><meta name="robots" content="noindex,nofollow">
+<link rel="preload" as="image" href="cinema/r000.jpg"><link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+<a href="#accueil" class="seal" aria-label="Lumière, Paris"><svg viewBox="0 0 70 54" fill="none" stroke="currentColor" aria-hidden="true">
+<path d="M3 45h64M11 50h48M14 42a21 21 0 0 1 42 0" stroke-width="1"/>
+<path d="M35 18V6" transform="rotate(-90 35 42)"/><path d="M35 18V11" transform="rotate(-81 35 42)"/><path d="M35 18V6" transform="rotate(-72 35 42)"/><path d="M35 18V11" transform="rotate(-63 35 42)"/><path d="M35 18V6" transform="rotate(-54 35 42)"/><path d="M35 18V11" transform="rotate(-45 35 42)"/><path d="M35 18V6" transform="rotate(-36 35 42)"/><path d="M35 18V11" transform="rotate(-27 35 42)"/><path d="M35 18V6" transform="rotate(-18 35 42)"/><path d="M35 18V11" transform="rotate(-9 35 42)"/><path d="M35 18V6" transform="rotate(0 35 42)"/><path d="M35 18V11" transform="rotate(9 35 42)"/><path d="M35 18V6" transform="rotate(18 35 42)"/><path d="M35 18V11" transform="rotate(27 35 42)"/><path d="M35 18V6" transform="rotate(36 35 42)"/><path d="M35 18V11" transform="rotate(45 35 42)"/><path d="M35 18V6" transform="rotate(54 35 42)"/><path d="M35 18V11" transform="rotate(63 35 42)"/><path d="M35 18V6" transform="rotate(72 35 42)"/><path d="M35 18V11" transform="rotate(81 35 42)"/><path d="M35 18V6" transform="rotate(90 35 42)"/><path d="M29 27h8m-4 0v14h8l2-4M29 41h6" stroke-width="1.65"/></svg><span>PARIS VI<sup>e</sup></span></a>
+<nav><a href="#accueil" data-en="The house">La maison</a><a href="#carte" data-en="Menu">La carte</a><a href="#visite" data-en="3D tour">Visite 3D</a><a href="#adresse" data-en="Find us">L’adresse</a></nav>
+<button id="lang">EN</button><button class="reserve" data-en="Book a table">Réserver</button>
+<button id="burger" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+</header><main>
+<section id="accueil" aria-label="Lumière">
+<div class="film">
+<div class="backdrop"><img id="hero" fetchpriority="high" src="cinema/r000.jpg" alt="La façade de Lumière, Saint-Germain-des-Prés" fetchpriority="high"><canvas id="reel" aria-hidden="true"></canvas><img id="cloth" src="cinema/plate.jpg" alt=""></div>
+<div class="stationery" aria-hidden="true">
+<svg class="engraving" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="0.65">
+<defs><g id="lineFans"><path d="M-4 184 C108 398 292 84 490 102 S784 566 790 890"/><path d="M-4 192 C114 405 295 98 496 117 S784 574 790 890"/><path d="M-4 200 C120 412 298 112 502 132 S784 582 790 890"/><path d="M-4 208 C126 419 301 126 508 147 S784 590 790 890"/><path d="M-4 216 C132 426 304 140 514 162 S784 598 790 890"/><path d="M-4 224 C138 433 307 154 520 177 S784 606 790 890"/><path d="M-4 232 C144 440 310 168 526 192 S784 614 790 890"/><path d="M-4 240 C150 447 313 182 532 207 S784 622 790 890"/><path d="M-4 248 C156 454 316 196 538 222 S784 630 790 890"/><path d="M-4 256 C162 461 319 210 544 237 S784 638 790 890"/><path d="M-4 264 C168 468 322 224 550 252 S784 646 790 890"/><path d="M-4 272 C174 475 325 238 556 267 S784 654 790 890"/><path d="M-4 280 C180 482 328 252 562 282 S784 662 790 890"/><path d="M-4 288 C186 489 331 266 568 297 S784 670 790 890"/><path d="M-4 296 C192 496 334 280 574 312 S784 678 790 890"/><path d="M-4 304 C198 503 337 294 580 327 S784 686 790 890"/><path d="M-4 312 C204 510 340 308 586 342 S784 694 790 890"/><path d="M-4 320 C210 517 343 322 592 357 S784 702 790 890"/><path d="M-4 328 C216 524 346 336 598 372 S784 710 790 890"/><path d="M-4 336 C222 531 349 350 604 387 S784 718 790 890"/><path d="M-4 344 C228 538 352 364 610 402 S784 726 790 890"/><path d="M-4 352 C234 545 355 378 616 417 S784 734 790 890"/><path d="M-4 360 C240 552 358 392 622 432 S784 742 790 890"/><path d="M-4 368 C246 559 361 406 628 447 S784 750 790 890"/><path d="M-4 376 C252 566 364 420 634 462 S784 758 790 890"/><path d="M-4 384 C258 573 367 434 640 477 S784 766 790 890"/><path d="M-4 392 C264 580 370 448 646 492 S784 774 790 890"/><path d="M-4 400 C270 587 373 462 652 507 S784 782 790 890"/><path d="M-4 408 C276 594 376 476 658 522 S784 790 790 890"/><path d="M-4 416 C282 601 379 490 664 537 S784 798 790 890"/><path d="M-4 424 C288 608 382 504 670 552 S784 806 790 890"/><path d="M-4 432 C294 615 385 518 676 567 S784 814 790 890"/><path d="M-4 440 C300 622 388 532 682 582 S784 822 790 890"/><path d="M-4 448 C306 629 391 546 688 597 S784 830 790 890"/><path d="M-4 456 C312 636 394 560 694 612 S784 838 790 890"/><path d="M-4 464 C318 643 397 574 700 627 S784 846 790 890"/><path d="M-4 472 C324 650 400 588 706 642 S784 854 790 890"/><path d="M-4 480 C330 657 403 602 712 657 S784 862 790 890"/><path d="M-4 488 C336 664 406 616 718 672 S784 870 790 890"/></g></defs>
+<use href="#lineFans"/><use href="#lineFans" transform="translate(1600 0) scale(-1 1)"/></svg></div>
+<div id="opening"><div class="archRim"></div><div class="archRim inner"></div>
+<div id="pluie" aria-hidden="true"></div></div>
+<div class="shade"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div id="titleCard">
+<div class="flourish"><svg width="88" height="24" viewBox="0 0 88 24" fill="none" stroke="currentColor"><path d="M0 12h26m36 0h26M44 1Q44 12 33 12Q44 12 44 23Q44 12 55 12Q44 12 44 1Z"/></svg></div>
+<div class="overline" data-en="An invitation for two">Invitation pour deux</div>
+<h1>Lumière</h1>
+<p data-en="An evening in Saint-Germain">Un soir à Saint-Germain</p>
+</div>
+<div class="setType" aria-hidden="true"><div><small data-en="By the window">À la fenêtre</small><em>Table 02</em></div><div><small data-en="Left Bank">Rive gauche</small><em>19 h 30</em></div></div>
+<div id="doorTitle" class="phrase" data-en="Come in.">Entrez.</div>
+<div id="salonTitle" class="phrase" data-en="Your table by the window.">Votre table, à la fenêtre.</div>
+<div id="bookScene" aria-hidden="true"><div id="book"><div class="sheet"><span>II</span></div><div id="leaf"><div class="faceBook"><b>L U M I È R E</b><small>—　II　—</small><em>Le dîner</em><small>T A B L E　0 2</small><small>P A R I S</small></div><div class="verso"></div></div></div></div>
+<div class="plating" aria-hidden="true"><div class="foodArt"><i></i><i></i><i></i></div>
+<div class="foodDetails"><div class="overline" data-en="Dinner　·　Table 02">Le dîner　·　Table 02</div>
+<div class="plateText"><small data-en="01   /   Starter">01   /   Entrée</small><h2>Saint-Jacques</h2><p data-en="Seared scallops, cauliflower cream and chive oil.">Noix poêlées, crème de chou-fleur et huile de ciboulette.</p><em>24 €</em></div>
+<div class="plateText"><small data-en="02   /   Main course">02   /   Plat</small><h2>Magret<br><i>de canard</i></h2><p data-en="Duck breast, cherry jus and crisp potato pavé.">Magret rosé, jus aux cerises et pavé de pommes de terre.</p><em>38 €</em></div>
+<div class="plateText"><small>03   /   Dessert</small><h2>Tarte Tatin</h2><p data-en="Caramelised apples and vanilla ice cream.">Pommes fondantes, caramel ambré et glace à la vanille.</p><em>14 €</em></div>
+</div></div>
+<div id="tableLinks"><button id="atWindow" data-en="Table 02 in 360° ↗">Table 02 à 360° ↗</button><button id="windowReserve" data-en="Book by the window">Réserver côté fenêtre</button></div>
+<div id="montage" hidden aria-hidden="true"><canvas id="insert"></canvas><i class="lens"></i><span id="filmCaption"></span></div>
+<div class="reelFoot">
+<div class="chapter"><em id="chapterN">01</em><i></i><span id="chapterName">La rue</span><time id="sunTime"></time></div>
+<button id="descend"><span data-en="Scroll to enter">Défiler pour entrer</span><svg width="18" height="26" viewBox="0 0 18 26" fill="none" stroke="currentColor"><path d="M9 1v22m-7-8 7 8 7-8"/></svg></button>
+<button id="autoFilm"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19"/><path fill="currentColor" stroke="none" d="M17 14l9 6-9 6Z"/></svg><span>Voir le film</span></button>
+</div>
+<div id="track" role="group" aria-label="Chapitres"></div>
+</div>
+</section>
+<section id="carte"><div class="label" data-en="Seasonal selection">La sélection de saison</div>
+<h2 data-en="On the menu">À la carte</h2>
+<div class="dishes">
+<button class="dish"><span class="pic"></span><small data-en="Starter">Entrée</small><b>Saint-Jacques <em>24 €</em></b><span data-en="Seared scallops, cauliflower, chive oil.">Noix poêlées, chou-fleur, huile de ciboulette.</span></button>
+<button class="dish"><span class="pic"></span><small data-en="Main course">Plat</small><b>Magret de canard <em>38 €</em></b><span data-en="Duck breast, cherry jus, potato pavé.">Jus aux cerises, pavé de pommes de terre.</span></button>
+<button class="dish"><span class="pic"></span><small>Dessert</small><b>Tarte Tatin <em>14 €</em></b><span data-en="Caramelised apples, vanilla ice cream.">Pommes caramélisées, glace à la vanille.</span></button>
+</div><button class="reserve" data-en="Book a table">Réserver une table</button></section>
+<section id="crepuscule">
+<div class="magic"><img src="cinema/r150.jpg" loading="lazy" alt=""><img id="duskPicture" src="cinema/dusk.jpg" loading="lazy" alt=""><div class="purple"></div>
+<div class="lumi"><div class="overline" data-en="The dining room">La salle</div><h2><span data-en="From day">Du jour</span> <i data-en="to dusk.">au soir.</i></h2>
+<a href="#visite" class="lineLink" data-en="Explore in 3D ↘">Explorer en 3D ↘</a>
+</div></div></section><section id="visite" tabindex="-1">
+<div id="stage"></div><div class="sceneWash"></div><div class="filmBand"></div><div class="credit"><em></em><strong></strong></div><span id="target"></span><div id="stepMarks"></div>
+<div id="pins"><button hidden data-pin="1" data-en="Salon">Salon</button><button hidden data-pin="0" data-en="Window">Fenêtre</button><button hidden data-pin="2" data-en="Bar">Bar</button></div><a class="nextMenu" href="#carte" data-en="Menu ↓">Carte ↓</a>
+<div class="tourTop"><div class="pill"><button id="pano" class="on" data-en="360° tour">Visite 360°</button><button id="walk" data-en="Walk in 3D">Balade 3D</button></div><div class="pill"><button id="day" class="on" data-en="☼ Day">☼ Jour</button><button id="night" data-en="☾ Night">☾ Soir</button></div></div>
+<div class="pill extras"><button id="guide">▶ Visite guidée</button><button id="sit">À la fenêtre</button></div><div id="tools3"><button id="planBtn"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M9 20H3V3h18v17h-7M3 11h5m5 0h8M15 3v8"/><circle cx="8" cy="7" r="1.7"/><circle cx="15" cy="15" r="1.7"/></svg></button><button id="gsSolo" hidden aria-hidden="true" tabindex="-1"></button><button id="expand" aria-label="Plein écran" title="Plein écran">⛶</button><button id="magnify" aria-label="Zoom">＋</button><button id="mutePins" aria-label="Afficher ou masquer les repères" title="Repères"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.7"/></svg></button></div><span id="loading" role="status"></span>
+<button id="unfold" hidden data-en="Open menu">Voir la carte</button>
+<aside id="tableMenu" hidden aria-label="La carte · Menu">
+ <button id="fold">×</button><div id="tableNo"></div>
+ <h3 data-en="Seasonal menu">La carte</h3>
+ <button id="plate"><span></span></button><p id="plateDesc" aria-live="polite"></p>
+ <div id="courseList"></div><button id="addMeal" class="saveMeal"></button><div id="menuSum" aria-live="polite"></div>
+ <button class="reserve" data-en="Book this table ↗">Réserver cette table ↗</button>
+</aside><div id="tourBottom"><div id="tourTitle"><span></span><h3></h3></div>
+<p id="instructions"></p>
+<div class="tourActions"><div class="pill" id="positions"><button data-spot="2" data-en="Entrance">Entrée</button><button data-spot="0" class="on" data-en="Dining room">La salle</button><button data-spot="1" data-en="Salon">Le salon</button><button data-spot="3" data-en="Bar">Le bar</button></div>
+<button class="reserve" id="choosePlan" data-en="Floor plan ↗">Plan de salle ↗</button></div>
+</div><div id="arrows"><button data-k="w" aria-label="Avancer">↑</button><button data-k="left" aria-label="Regarder à gauche">↶</button><button data-k="s" aria-label="Reculer">↓</button><button data-k="right" aria-label="Regarder à droite">↷</button></div>
+<button class="rotate" id="prevView" aria-label="Tourner à gauche">‹</button><button class="rotate" id="nextView" aria-label="Tourner à droite">›</button>
+</section>
+<section id="ambiance"><img id="ambImg" decoding="async" src="images/04-window.jpg" loading="lazy" alt="Lumière"><div id="gallery"><button data-img="02-exterior" data-en="Façade">Façade</button><button data-img="03-reverse" data-en="Salon">Salon</button><button class="on" data-img="04-window" data-en="Window">Fenêtre</button><button data-img="05-evening" data-en="Evening">Soirée</button></div></section>
+<section id="adresse">
+<div><div class="label" data-en="The neighbourhood">Le quartier</div><h2>Saint-Germain<br><i>des Prés</i></h2><p data-en="Paris 6th · Tuesday to Sunday">Paris 6ᵉ · Du mardi au dimanche</p><p>12h00 – 14h30 &nbsp; / &nbsp; 19h00 – 22h30</p>
+<p class="note" data-en="Concept restaurant. Map shows the neighbourhood only.">Établissement fictif. La carte indique uniquement le quartier.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Saint-Germain-des-Pr%C3%A9s+Paris+France" target="_blank" rel="noopener" data-en="Open Google Maps ↗">Ouvrir Google Maps ↗</a></div>
+<div class="map"><button id="showMap" data-en="Show the neighbourhood on Google Maps">Afficher le quartier sur Google Maps</button></div>
+</section></main>
+<footer><div class="signature">Lumière</div><span data-en="Fictional restaurant · Portfolio project">Restaurant fictif · Projet de démonstration</span><a href="#accueil" data-en="Back to top ↑">Retour en haut ↑</a></footer><dialog id="booking" aria-labelledby="bookingTitle"></dialog>
+<dialog id="plan" aria-labelledby="floorTitle">
+<button class="close" aria-label="Fermer">×</button>
+<div class="planSign">LUMIÈRE &nbsp; · &nbsp; PARIS VI<sup>e</sup></div>
+<h2 id="floorTitle" data-en="Where shall we sit?">Où s’attabler ?</h2>
+<div class="draft">
+<svg viewBox="0 0 460 265" fill="none" stroke="#875d43" stroke-width="1.35" aria-hidden="true">
+<defs><pattern id="parquet" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0h16v8H0zm8 8v8" opacity=".16"/></pattern>
+<g id="bistroSet"><circle fill="#fffaf0" r="19"/><path d="M-22 -9q-19 9 0 18M22 -9q19 9 0 18"/><circle r="5.5" cx="-10"/><circle r="5.5" cx="10"/></g>
+</defs>
+<path d="M24 18h410v219H24z" fill="url(#parquet)"/>
+<path d="M25 71v166h410V18H24v15M31 73v158h397V24H30v10M24 32h38a38 38 0 0 1-38 39M325 22v34m0 123v57" stroke-width="2"/>
+<path d="M314 18v39h20V18M314 237v-58h20v58" fill="#d9c098"/>
+<path d="M420 44h-20v161h20z" fill="#8e4443" stroke="#6b322b"/>
+<path d="M83 211v-36q0-14 14-14h156q14 0 14 14v36h-13v-31q0-6-6-6H102q-6 0-6 6v31z" fill="#d8bc8d"/>
+<path d="M83 221h184v10H83zM68 18h66v6H68zM145 18h66v6h-66zM225 18h66v6h-66z" fill="#e8d49a"/>
+<g fill="#8e4443"><circle cx="114" cy="145" r="8"/><circle cx="160" cy="145" r="8"/><circle cx="206" cy="145" r="8"/><circle cx="248" cy="145" r="8"/></g>
+<use href="#bistroSet" x="107" y="60"/><use href="#bistroSet" x="187" y="60"/><use href="#bistroSet" x="266" y="60"/>
+<use href="#bistroSet" x="381" y="93"/><use href="#bistroSet" x="381" y="158"/>
+<g fill="#784630" stroke="none" font-family="Georgia" font-size="13" font-style="italic"><text x="133" y="101" data-en="The windows">Les fenêtres</text><text x="348" y="214" data-en="Salon">Le salon</text><text x="15" y="257" data-en="Entrance">Entrée</text></g>
+<g id="here"><path fill="#b98030" fill-opacity=".36" stroke="none" d="M0 0l24-15q9 15 0 30z"/><circle fill="#a85f1d" stroke="white" r="5.8"/></g></svg>
+<button data-table="0" style="left:23.260869565217394%;top:22.641509433962266%">01</button>
+<button data-table="1" style="left:40.652173913043484%;top:22.641509433962266%">02</button>
+<button data-table="2" style="left:57.82608695652174%;top:22.641509433962266%">03</button>
+<button data-table="3" style="left:82.82608695652175%;top:35.09433962264151%">04</button>
+<button data-table="4" style="left:82.82608695652175%;top:59.62264150943396%">05</button>
+<button data-table="5" style="left:38.47826086956522%;top:71.69811320754717%">Bar</button></div>
+<div class="locationNote" aria-live="polite"></div>
+<div class="planActions"><button id="inspectSeat" data-en="See the view">Voir la vue</button><button id="claimSeat" data-en="Book this spot">Réserver ici</button></div></dialog>
+<dialog id="pass" aria-label="Saint-Jacques"><button class="close" aria-label="Fermer">×</button><div class="serveShot"><canvas width="1200" height="816"></canvas><small></small></div><div class="courseBar"><button id="playServe"></button><input type="range" min="0" max="84" value="0" aria-label="Dressage"><output></output></div><div class="passUnder"><h2>Saint-Jacques</h2><button class="saveMeal" id="fromPass"></button></div></dialog><dialog id="dishInfo" aria-label="Menu"><button class="close" aria-label="Fermer">×</button><div></div><p></p><button id="dishPlay" data-en="Watch the plating">Voir le dressage</button><button class="saveMeal" id="saveDish"></button><button class="reserve" data-en="Choose a table">Choisir une table</button></dialog>
+<script src="venue.js"></script><script defer src="rail.js"></script><script src="site.js" defer></script></body></html>
