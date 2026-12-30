@@ -1,0 +1,1 @@
+window.venue = { publish:false, name:"", address:null, url:"", description:"", booking:"" };
