@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr"><head><meta property="og:title" content="Lumière · Une table à Saint-Germain"><meta property="og:description" content="Entrez dans le bistrot, choisissez votre table et découvrez la carte. Visite interactive d’un restaurant fictif."><meta property="og:image" content="https://nexiope-addplus.github.io/lumiere-paris-demo/images/05-evening.jpg"><link rel="icon" href="data:,">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumière · Le Salon — Paris VIᵉ | 3D dining tour</title>
+<meta name="description" content="Découvrez Lumière, un bistrot parisien imaginaire à Saint-Germain-des-Prés. Visite immersive à 360°, carte de saison et simulation de réservation.">
+<meta name="theme-color" content="#271913"><meta name="robots" content="noindex,nofollow">
+<link rel="preload" as="image" href="../edition/images/05-evening.jpg"><link rel="preload" as="font" type="font/woff2" href="../edition/fonts/serif.woff2" crossorigin><link rel="stylesheet" href="../edition/style.css"><link rel="stylesheet" href="guide.css">
+</head><body>
+<header id="mast">
+<a class="ident" href="#accueil" aria-label="Lumière"><svg viewBox="-35 -35 70 70"><g id="sunburst"></g><text x="0" y="13" text-anchor="middle">L</text></svg><span>Lumière</span></a>
+<nav id="links"><a href="#accueil" data-en="The house">La maison</a><a href="#carte" data-en="Menu">La carte</a><a href="#visite" data-en="3D tour">Visite 3D</a><a href="#adresse" data-en="Find us">Accès</a></nav>
+<div class="services"><button id="lang" aria-label="Français / English">EN</button><button class="reserve"><span data-en="Book a table">Réserver</span> <svg viewBox="0 0 18 18"><path d="M3 15 15 3M4 3h11v11"/></svg></button><button id="burger" aria-controls="links" aria-expanded="false" aria-label="Menu"><i></i><i></i></button></div>
+</header>
+<main>
+<section id="accueil">
+<div id="journey">
+<div class="envelope">
+<video id="walkfilm" muted playsinline disablepictureinpicture preload="none" poster="../edition/cinema/r000.jpg"></video>
+<div id="opening-photo"></div><div id="light"></div>
+</div>
+<div class="scrim"></div>
+<div id="signature">
+<svg class="maison" viewBox="0 0 196 91" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<defs><g id="arch"><path d="M0 0v-23a10 10 0 0 1 20 0V0m-20-22h20M10-22V0M2-3h16m-14-6h4m4 0h4M10-23v-9m-1 9-5-7m7 7 5-7"/></g>
+<g id="tree"><path d="M0-9v-21m0 17-6-10m6 6 5-11m-9 13q-9 0-6-7-5-4 1-8-3-7 4-8 6-10 9 0 7 0 6 9 6 4 1 8 1 6-7 6M-6-11H6L4 0H-4ZM-7-9H7"/></g></defs>
+<path d="M15 82h166M33 85h130M40 80V36h116v44M34 36h128l-8-11H42ZM42 25V6h112v19M38 6h120M42 3h112M40 24h116M34 36q0 9 8 3q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q8 6 8-3"/>
+<g id="stripes"></g><use href="#arch" x="48" y="80"/><use href="#arch" x="76" y="80"/><use href="#arch" x="104" y="80"/><use href="#arch" x="132" y="80"/>
+<use href="#tree" x="22" y="81"/><use href="#tree" x="174" y="81"/>
+<path d="M44 43v37m28-37v37m28-37v37m28-37v37m26-37v37M47 13h20m60 0h22m-96 4h13m64 0h13"/>
+<text x="98" y="19" fill="currentColor" stroke="none" font-family="Georgia" font-size="10" text-anchor="middle" letter-spacing="1.4">LUMIÈRE</text></svg>
+<h1>Lumière</h1>
+<div class="tag"><i></i><span data-en="Parisian Bistrot">Bistrot parisien</span><b>✦</b> Paris VIᵉ<i></i></div>
+</div>
+<div class="moments">
+<div><small>01 &nbsp; / &nbsp; Saint-Germain-des-Prés</small><em data-en="An evening in Paris.">Un soir à Paris.</em></div>
+<div><small>02 &nbsp; / &nbsp; Lumière</small><em data-en="Come inside.">Entrez donc.</em></div>
+<div><small>03 &nbsp; / &nbsp; Table 02</small><em data-en="By the window.">Près de la fenêtre.</em></div>
+</div>
+<div id="footline">
+<button id="playfilm"><span class="disc"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></svg></span><span id="playlabel">Voir le film</span></button>
+<button id="enter"><span data-en="Scroll to enter">Défiler pour entrer</span><svg viewBox="0 0 22 35"><path d="M11 1v31m-7-8 7 8 7-8"/></svg></button>
+<div id="district"><svg viewBox="0 0 24 24"><path d="M12 22C8 17 4 13 4 9a8 8 0 1116 0c0 4-4 8-8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg><a href="#adresse">Saint-Germain-des-Prés</a></div>
+<button id="skip" data-en="Skip to menu ↓">La carte ↓</button>
+</div>
+<div id="filmline"></div></div></section>
+<section id="tasting">
+<div id="carte">
+<div id="present"><div id="folio" aria-hidden="true"></div><button id="turn" data-en="Open the menu">Ouvrir la carte</button></div>
+<div class="dinner">
+<div class="microline" data-en="Three courses · Dinner">En trois temps · Dîner</div><h2 data-en="The menu">La carte</h2>
+<div id="options">
+<button class="dish"><span class="pic"></span><small data-en="Starter">Entrée</small><b>Saint-Jacques <em>24 €</em></b><span data-en="Seared scallops, cauliflower, chive oil.">Noix poêlées, chou-fleur, huile de ciboulette.</span></button>
+<button class="dish"><span class="pic"></span><small data-en="Main course">Plat</small><b>Magret de canard <em>38 €</em></b><span data-en="Duck breast, cherry jus, potato pavé.">Jus aux cerises, pavé de pommes de terre.</span></button>
+<button class="dish"><span class="pic"></span><small>Dessert</small><b>Tarte Tatin <em>14 €</em></b><span data-en="Caramelised apples, vanilla ice cream.">Pommes caramélisées, glace à la vanille.</span></button>
+</div>
+<div class="menucta"><button class="reserve" data-en="Book a table ↗">Réserver une table ↗</button><button id="atWindow" data-en="Sit by the window">S’asseoir à la fenêtre</button></div>
+</div></div></section>
+<section id="service"><div class="passage"><div class="cook"><video id="plated" playsinline muted preload="none" poster="../edition/cinema/d046.webp" aria-hidden="true"></video></div>
+<div class="entree">
+<svg width="90" height="78" viewBox="-50 -45 100 85" stroke="currentColor" stroke-width="1" fill="none">
+<path d="M-6 26Q-25 17-42-8Q-46-15-39-18Q-39-25-31-26Q-29-34-20-33Q-14-41-6-36Q0-43 6-36Q14-41 20-33Q29-34 31-26Q39-25 39-18Q46-15 42-8Q25 17 6 26L-6 26M-15 20l-3 10 12-4M15 20l3 10-12-4"/>
+<path d="M-5.6000000000000005 24Q-30 1 -41 -13.5"/><path d="M-4.48 24Q-24 1 -36 -21.6"/><path d="M-3.3600000000000003 24Q-18 1 -28 -27.9"/><path d="M-2.24 24Q-12 1 -20 -32.4"/><path d="M-1.12 24Q-6 1 -10 -35.1"/><path d="M0 24Q0 1 0 -36"/><path d="M1.12 24Q6 1 10 -35.1"/><path d="M2.24 24Q12 1 20 -32.4"/><path d="M3.3600000000000003 24Q18 1 28 -27.9"/><path d="M4.48 24Q24 1 36 -21.6"/><path d="M5.6000000000000005 24Q30 1 41 -13.5"/></svg>
+<div class="microline" data-en="From the kitchen">En cuisine</div><h2>Saint-Jacques</h2>
+<p data-en="Seared scallops, cauliflower cream and chive oil.">Noix poêlées, crème de chou-fleur et huile de ciboulette.</p>
+<button id="detail" data-en="Discover the dish ↗">Découvrir le plat ↗</button>
+</div></div></section>
+<section id="evening">
+<div class="barphotograph"></div><div class="windowIntro"><div class="microline">Saint-Germain-des-Prés &nbsp; · &nbsp; Paris</div><h2 data-en="Your table awaits.">À votre table.</h2>
+<div><a class="visitlink" href="#visite" data-en="Walk through the dining room ↓">Parcourir la salle en 3D ↓</a>
+<button id="windowReserve" data-en="Book by the window">Réserver côté fenêtre</button></div></div></section>
+<section id="visite" tabindex="-1">
+<div class="salon-brand"><a href="#accueil">Lumière</a><span>PARIS &nbsp; VIᵉ</span></div><div id="stage"></div><div class="sceneWash"></div><div class="filmBand"></div><div class="credit"><em></em><strong></strong></div><span id="target"></span><div id="stepMarks"></div>
+<div id="pins"><button hidden data-pin="1" data-en="Salon">Salon</button><button hidden data-pin="0" data-en="Window">Fenêtre</button><button hidden data-pin="2" data-en="Bar">Bar</button></div><a class="nextMenu" href="#carte" data-en="Menu ↓">Carte ↓</a>
+<div class="tourTop"><div class="pill"><button id="pano" class="on" data-en="360° view">Vue 360°</button><button id="walk" data-en="Free walk">Balade 3D</button></div><div class="pill"><button id="day" class="on" data-en="☼ Day">☼ Jour</button><button id="night" data-en="☾ Night">☾ Soir</button></div></div>
+<div class="pill extras"><button id="guide">▶ Visite guidée</button><button id="sit">À la fenêtre</button></div><div id="tools3"><button id="planBtn"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M9 20H3V3h18v17h-7M3 11h5m5 0h8M15 3v8"/><circle cx="8" cy="7" r="1.7"/><circle cx="15" cy="15" r="1.7"/></svg></button><button id="gsSolo" hidden aria-hidden="true" tabindex="-1"></button><button id="expand" aria-label="Plein écran" title="Plein écran">⛶</button><button id="magnify" aria-label="Zoom">＋</button><button id="mutePins" aria-label="Afficher ou masquer les repères" title="Repères"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.7"/></svg></button></div><span id="loading" role="status"></span>
+<button id="unfold" hidden data-en="Open menu">Voir la carte</button>
+<aside id="tableMenu" hidden aria-label="La carte · Menu">
+ <button id="fold">×</button><div id="tableNo"></div>
+ <h3 data-en="Seasonal menu">La carte</h3>
+ <button id="plate"><span></span></button><p id="plateDesc" aria-live="polite"></p>
+ <div id="courseList"></div><button id="addMeal" class="saveMeal"></button><div id="menuSum" aria-live="polite"></div>
+ <button class="reserve" data-en="Book this table ↗">Réserver cette table ↗</button>
+</aside><div id="tourBottom"><div id="tourTitle"><span></span><h3></h3></div>
+<p id="instructions"></p>
+<div class="tourActions"><div class="pill" id="positions"><button data-spot="2" data-en="Entrance">Entrée</button><button data-spot="0" class="on" data-en="Dining room">La salle</button><button data-spot="1" data-en="Salon">Le salon</button><button data-spot="3" data-en="Bar">Le bar</button></div>
+<button class="reserve" id="choosePlan" data-en="Floor plan ↗">Plan de salle ↗</button></div>
+</div><div id="arrows"><button data-k="w" aria-label="Avancer">↑</button><button data-k="left" aria-label="Regarder à gauche">↶</button><button data-k="s" aria-label="Reculer">↓</button><button data-k="right" aria-label="Regarder à droite">↷</button></div>
+<button class="rotate" id="prevView" aria-label="Tourner à gauche">‹</button><button class="rotate" id="nextView" aria-label="Tourner à droite">›</button>
+</section>
+<section id="ambiance"><img id="ambImg" decoding="async" src="../edition/images/04-window.jpg" loading="lazy" alt="Lumière"><div id="gallery"><button data-img="02-exterior" data-en="Façade">Façade</button><button data-img="03-reverse" data-en="Salon">Salon</button><button class="on" data-img="04-window" data-en="Window">Fenêtre</button><button data-img="05-evening" data-en="Evening">Soirée</button></div></section>
+<section id="adresse">
+<div><div class="label" data-en="The neighbourhood">Le quartier</div><h2>Saint-Germain<br><i>des Prés</i></h2><p data-en="Paris 6th · Tuesday to Sunday">Paris 6ᵉ · Du mardi au dimanche</p><p>12h00 – 14h30 &nbsp; / &nbsp; 19h00 – 22h30</p>
+<p class="note" data-en="Concept restaurant. Map shows the neighbourhood only.">Établissement fictif. La carte indique uniquement le quartier.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Saint-Germain-des-Pr%C3%A9s+Paris+France" target="_blank" rel="noopener" data-en="Open Google Maps ↗">Ouvrir Google Maps ↗</a></div>
+<div class="map"><button id="showMap" data-en="Show the neighbourhood on Google Maps">Afficher le quartier sur Google Maps</button></div>
+</section></main>
+<footer><div class="signature">Lumière</div><span data-en="Fictional restaurant · Portfolio project">Restaurant fictif · Projet de démonstration</span><a href="#accueil" data-en="Back to top ↑">Retour en haut ↑</a></footer><dialog id="booking" aria-labelledby="bookingTitle"></dialog>
+<dialog id="plan" aria-labelledby="floorTitle">
+<button class="close" aria-label="Fermer">×</button>
+<div class="planSign">LUMIÈRE &nbsp; · &nbsp; PARIS VI<sup>e</sup></div>
+<h2 id="floorTitle" data-en="Where shall we sit?">Où s’attabler ?</h2>
+<div class="draft">
+<svg viewBox="0 0 460 265" fill="none" stroke="#875d43" stroke-width="1.35" aria-hidden="true">
+<defs><pattern id="parquet" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0h16v8H0zm8 8v8" opacity=".16"/></pattern>
+<g id="bistroSet"><circle fill="#fffaf0" r="19"/><path d="M-22 -9q-19 9 0 18M22 -9q19 9 0 18"/><circle r="5.5" cx="-10"/><circle r="5.5" cx="10"/></g>
+</defs>
+<path d="M24 18h410v219H24z" fill="url(#parquet)"/>
+<path d="M25 71v166h410V18H24v15M31 73v158h397V24H30v10M24 32h38a38 38 0 0 1-38 39M325 22v34m0 123v57" stroke-width="2"/>
+<path d="M314 18v39h20V18M314 237v-58h20v58" fill="#d9c098"/>
+<path d="M420 44h-20v161h20z" fill="#8e4443" stroke="#6b322b"/>
+<path d="M83 211v-36q0-14 14-14h156q14 0 14 14v36h-13v-31q0-6-6-6H102q-6 0-6 6v31z" fill="#d8bc8d"/>
+<path d="M83 221h184v10H83zM68 18h66v6H68zM145 18h66v6h-66zM225 18h66v6h-66z" fill="#e8d49a"/>
+<g fill="#8e4443"><circle cx="114" cy="145" r="8"/><circle cx="160" cy="145" r="8"/><circle cx="206" cy="145" r="8"/><circle cx="248" cy="145" r="8"/></g>
+<use href="#bistroSet" x="107" y="60"/><use href="#bistroSet" x="187" y="60"/><use href="#bistroSet" x="266" y="60"/>
+<use href="#bistroSet" x="381" y="93"/><use href="#bistroSet" x="381" y="158"/>
+<g fill="#784630" stroke="none" font-family="Georgia" font-size="13" font-style="italic"><text x="133" y="101" data-en="The windows">Les fenêtres</text><text x="348" y="214" data-en="Salon">Le salon</text><text x="15" y="257" data-en="Entrance">Entrée</text></g>
+<g id="here"><path fill="#b98030" fill-opacity=".36" stroke="none" d="M0 0l24-15q9 15 0 30z"/><circle fill="#a85f1d" stroke="white" r="5.8"/></g></svg>
+<button data-table="0" style="left:23.260869565217394%;top:22.641509433962266%">01</button>
+<button data-table="1" style="left:40.652173913043484%;top:22.641509433962266%">02</button>
+<button data-table="2" style="left:57.82608695652174%;top:22.641509433962266%">03</button>
+<button data-table="3" style="left:82.82608695652175%;top:35.09433962264151%">04</button>
+<button data-table="4" style="left:82.82608695652175%;top:59.62264150943396%">05</button>
+<button data-table="5" style="left:38.47826086956522%;top:71.69811320754717%">Bar</button></div>
+<div class="locationNote" aria-live="polite"></div>
+<div class="planActions"><button id="inspectSeat" data-en="See the view">Voir la vue</button><button id="claimSeat" data-en="Book this spot">Réserver ici</button></div></dialog>
+<dialog id="pass" aria-label="Saint-Jacques"><button class="close" aria-label="Fermer">×</button><div class="serveShot"><canvas width="1200" height="816"></canvas><small></small></div><div class="courseBar"><button id="playServe"></button><input type="range" min="0" max="84" value="0" aria-label="Dressage"><output></output></div><div class="passUnder"><h2>Saint-Jacques</h2><button class="saveMeal" id="fromPass"></button></div></dialog><dialog id="dishInfo" aria-label="Menu"><button class="close" aria-label="Fermer">×</button><div></div><p></p><button id="dishPlay" data-en="Watch the plating">Voir le dressage</button><button class="saveMeal" id="saveDish"></button><button class="reserve" data-en="Choose a table">Choisir une table</button></dialog>
+<script src="../edition/venue.js"></script><script src="experience.js" defer></script><a class="credits" href="credits.txt" target="_blank" rel="noopener">Lumière · Crédits 3D</a></body></html>

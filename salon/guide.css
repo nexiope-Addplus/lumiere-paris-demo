@@ -1,0 +1,34 @@
+#visite{background:#170e09}
+#stage{background:linear-gradient(180deg,#10070455,#1b0d0588),url('../edition/images/05-evening.jpg') center/cover}
+.salon-brand{position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:6;display:flex;align-items:center;gap:13px;color:#fff3dd;text-shadow:0 1px 12px #1a0903}
+.salon-brand a{font:italic 32px/1 Georgia,serif;letter-spacing:-.04em;color:inherit;text-decoration:none}
+.salon-brand span{font:10px/1 sans-serif;letter-spacing:.26em;border-left:1px solid #e5cfad77;padding-left:14px}
+#visite.voyage .salon-brand,#visite.calm .salon-brand,#visite.dining .salon-brand{opacity:0;pointer-events:none}
+#visite .tourTop,#visite .extras{top:78px}
+#visite #tools3{top:140px}
+#visite #tourTitle h3{font-size:clamp(40px,4.2vw,70px)}
+#visite #tourTitle{pointer-events:none}
+#visite #pins .seatMark:not(:hover):not(:focus-visible){overflow:hidden;color:transparent;border:1px solid #fce2b499;width:22px;height:22px;min-width:0;padding:0;border-radius:50%;background:radial-gradient(circle,#ffedc9 2px,#37241570 3px);white-space:nowrap;box-shadow:0 0 0 4px #fcd9a415}
+#visite #pins .seatMark:not(:hover):not(:focus-visible):before{display:none}
+#visite #unfold{top:auto;bottom:8%;transform:translateX(-50%)}
+#visite #instructions{letter-spacing:.025em}
+.credits{display:block;background:#211712;color:#efdfc9;padding:24px;text-align:center;font:11px sans-serif;letter-spacing:.2em}
+@media(max-width:850px){
+.salon-brand{display:none}
+#visite .tourTop{top:19px}
+#visite .extras{top:72px}
+#visite #tools3{top:124px}
+#visite #tourTitle h3{font-size:34px}
+}
+@media(max-height:540px){.salon-brand{display:none}#visite .tourTop,#visite .extras{top:10px}#visite #tools3{top:66px}}
+#visite #unfold{bottom:14%;z-index:8}
+#visite #tourBottom{pointer-events:none}
+#visite #tourBottom button{pointer-events:auto}
+#visite .salon-brand{pointer-events:none}
+#visite .salon-brand a{pointer-events:auto}
+#visite.calm .salon-brand a,#visite.dining .salon-brand a,#visite.voyage .salon-brand a{pointer-events:none}
+@media(max-width:850px){#visite #unfold{bottom:clamp(183px,27%,280px)}#visite.dining #instructions{display:none}}
+@media(max-height:550px){#visite #unfold{bottom:35%}}
+#visite.loadingWalk #walk:after{content:"";display:inline-block;margin-left:6px;vertical-align:middle;width:8px;height:8px;border:1px solid currentColor;border-top-color:transparent;border-radius:100%;animation:opening .8s linear infinite}
+@keyframes opening{to{transform:rotate(360deg)}}
+

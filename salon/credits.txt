@@ -1,0 +1,26 @@
+LUMIÈRE   /   LE SALON     ·     Paris VIe
+An independent fictional restaurant and an interactive web demonstration.
+No reservations are sent to a venue.
+
+Table service
+NVIDIA SimReady Assets, NVIDIA, licensed CC BY 4.0
+https://huggingface.co/datasets/nvidia/simready-assets
+https://creativecommons.org/licenses/by/4.0/
+dishware_cutlery_fork_a01, dishware_cutlery_knife_a01,
+dishware_glass_wineRed_b01, dishware_plate_medium_b01.
+USD geometry reoriented, rescaled, simplified and converted to glTF in Blender.
+New real-time materials, lighting and arrangement. No affiliation or endorsement.
+
+Floor
+Herringbone Mult Parquet • Quixel Megascans (uejnbefv)
+https://www.fab.com/listings/ce7d6981-4a89-4620-b0ba-a9cfdb7968e6
+Bar counter
+Ziarat White Marble • Quixel Megascans (tgzkdehv)
+https://www.fab.com/listings/3a50ef74-5bf8-442a-ad74-37e31c53683c
+Fab Standard License. Incorporated into a space-specific floor with baked
+shading, finish and room lighting. No right to redistribute the original assets.
+
+Technology
+Three.js, GSAP, Lenis, Cormorant Garamond and Manrope.
+Lighting projections and gaussian samples are from the virtual scene.
+This is not a scan of a real restaurant.
